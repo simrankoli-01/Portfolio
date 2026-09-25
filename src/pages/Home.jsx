@@ -83,7 +83,7 @@ const Home = ({ startAnimation = false }) => {
   className="
     absolute
     left-1/2
-    bottom-35
+    bottom-0
     z-1
     aspect-square
     w-screen

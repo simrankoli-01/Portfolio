@@ -156,7 +156,7 @@ const Herotext = ({ startAnimation = false }) => {
             </a>
           </div>
         </div>
-        <div className="absolute md:bottom-1 left-5 right-5 flex items-center justify-between sm:left-8 sm:right-8 md:left-12 md:right-12 lg:left-16 lg:right-16">
+        <div className="absolute bottom-1 left-5 right-5 flex items-center justify-between sm:left-8 sm:right-8 md:left-12 md:right-12 lg:left-16 lg:right-16">
 
           <span className="font-[space] text-[9px] tracking-[0.15em] text-white sm:text-[10px]">
             {time}
