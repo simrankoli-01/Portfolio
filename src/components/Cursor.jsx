@@ -70,8 +70,7 @@ const Cursor = () => {
         -translate-x-1/2
         -translate-y-1/2
         items-center justify-center
-       
-        bg-[#1F3050]
+        bg-white
         rounded-full
         text-white
       "

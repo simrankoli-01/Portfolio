@@ -79,23 +79,30 @@ const Home = ({ startAnimation = false }) => {
       "
     >
 
-      <div
-        className="
+     <div
+  className="
     absolute
     left-1/2
-    md:top-1/2
-    top-96
+    bottom-[-8%]
     z-1
     aspect-square
-    w-[88vw]
+    w-screen
     max-w-180
     -translate-x-1/2
-    -translate-y-1/2
-    sm:w-[78vw]
+
+    sm:bottom-[-10%]
+    sm:w-[88vw]
+
+    md:top-1/2
+    md:bottom-auto
     md:w-[68vw]
+    md:max-w-180
+    md:-translate-y-1/2
+
     lg:w-[58vw]
     xl:w-[52vw]
-  ">
+  "
+>
         <div
           ref={domeRef}
           className="
