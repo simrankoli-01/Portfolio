@@ -66,13 +66,14 @@ const Cursor = () => {
         pointer-events-none
         fixed left-0 top-0
         z-9999
-        h-8 w-8
+        h-5 w-5
         -translate-x-1/2
         -translate-y-1/2
         items-center justify-center
+       
+        bg-[#1F3050]
         rounded-full
-        bg-pink-300
-        text-black
+        text-white
       "
     >
       <span
@@ -80,7 +81,7 @@ const Cursor = () => {
           cursor-text
           opacity-0
           font-[comet]
-          text-[6.5px]
+          text-[5.5px]
           font-medium
           uppercase
           tracking-wider

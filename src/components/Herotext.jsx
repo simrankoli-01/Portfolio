@@ -4,12 +4,10 @@ import { useEffect, useState } from "react";
 
 const Herotext = ({ startAnimation = false }) => {
   const [time, setTime] = useState("");
-  const name = `Simran Koli`
 
   const scrollTonext = () => {
     document.getElementById("intro-page")?.scrollIntoView({ behavior: "smooth" })
   }
-
   useGSAP(() => {
     if (!startAnimation) return;
 
@@ -43,79 +41,156 @@ const Herotext = ({ startAnimation = false }) => {
     return () => clearInterval(interval);
   }, []);
   return (
-    <main className="w-full text-white">
-      <div
-        className="mx-auto flex min-h-screen w-full max-w-350 flex-col items-start px-5 pt-80 sm:px-8 md:px-12 md:pt-30 lg:px-20 lg:pt-25 xl:px-24">
-        <div className="hire px-1 flex items-center gap-2 sm:gap-3">
-          <span className="relative flex h-2 w-2 shrink-0">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-[#dfaed6]" />
-          </span>
-          <span
-            className="font-[space] text-[8px] uppercase tracking-[0.22em] text-pink-300 sm:text-[9px] sm:tracking-[0.28em] md:text-[10px]  md:tracking-[0.32em]
-  "
-          >
-            Available for opportunities
-          </span>
-        </div>
-        <h1
-          className="mt-5 max-w-full font-[comet] text-[clamp(3.4rem,12vw,9.5rem)] font-bold leading-[0.8] tracking-[-0.055em] sm:mt-6 md:text-[clamp(5rem,10vw,9.5rem)]
-          "> {name.split("").map((char, index) => (
-            <span
-              key={index}
-              className="name-char inline-block text-pink-300">
-              {char === " " ? "\u00A0" : char}
-            </span>
-          ))}
-          <span className="text-[#f4b1e1]">.</span>
-        </h1>
-        
-        <div
-          className="mt-10 w-full max-w-85 sm:mt-12 sm:max-w-95 md:mt-14 md:max-w-105">
-          <div
-            className="h2 font-[galaxy] text-[clamp(1.8rem,6vw,3.2rem)] leading-[0.9] tracking-tighter md:text-[clamp(2.2rem,3vw,3.2rem)]
-            ">
-            <span className="frontend block text-pink-200">
-              Frontend
-            </span>
-            <span className="developer block text-[#bab7b0]">
-              Developer
-            </span>
-          </div>
-          <p className="mt-3 max-w-75 overflow-hidden font-[stars] text-[11px] md:leading-normal sm:leading-[1.85] text-gray-400 sm:max-w-85 sm:text-xs md:max-w-92.5 md:text-[15px]">
-            <span className="para-line block">I build modern, interactive and responsive digital</span>
-            <span className="para-line block">experiences with React, GSAP and thoughtful</span>
-            <span className="para-line block">frontend design</span>
-          </p>
+   <main className="relative h-full w-full text-[#1F3050]">
+  <div className="mx-auto flex min-h-screen w-full max-w-[1600px] flex-col px-5 pb-5 pt-24 sm:px-8 sm:pt-28 md:px-12 lg:px-16">
 
-          <div className="mt-4 gap-4 sm:mt-5">
-            <a
-              href="/simran.docx"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="magnetic-button cursor-button rounded-full border px-5 py-2 font-[space] text-[9px] uppercase tracking-[0.22em] transition-all duration-300 hover:bg-white hover:text-black"
-            >
-              View CV
-            </a>
-          </div>
-        </div>
-        <div
-          className="mt-auto flex w-full items-end justify-between gap-4 pb-5 pt-8 sm:pb-6">
-          <span className="font-[space] text-[9px] tracking-[0.15em]  text-white sm:text-xs sm:tracking- [0.2em] ">
-            {time}
-          </span>
-          <div onClick={scrollTonext} className="flex py-1 items-center gap-1 sm:gap-1 text-white">
-            <span
-              className="hidden font-[space] text-[8px] uppercase tracking-[0.2em] sm:block sm:text-[9px] sm:tracking-[0.25em] md:text-[10px] md:tracking-[0.3em]">
-              Scroll to explore
-            </span>
-            <span className="scroll-arrow text-lg">
-              ↓
-            </span>
-          </div>
-        </div>
+    <div className="flex w-full items-start justify-between">
+
+      <div className="hire flex items-center gap-2.5 sm:gap-3">
+        <span className="relative flex h-2 w-2 shrink-0">
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#142041]/40" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-[#40577d]" />
+        </span>
+
+        <span className="font-[space] text-[8px] uppercase tracking-[0.2em] text-[#344866] sm:text-[9px] md:text-[10px]">
+          Available for opportunities
+        </span>
       </div>
-    </main>
+
+      <h1
+        className="
+          hidden
+          text-right
+          font-[comet]
+          text-[clamp(4rem,9vw,8rem)]
+          font-bold
+          uppercase
+          leading-[0.72]
+          tracking-[-0.06em]
+          text-[#1F3050]
+          sm:block
+        "
+      >
+        <span className="name-line block">Simran</span>
+        <span className="name-line block">
+          Koli<span className="text-[#526583]">.</span>
+        </span>
+      </h1>
+    </div>
+    <div className="mt-8 overflow-hidden sm:hidden">
+      <h1
+        className="
+          font-[comet]
+          text-[clamp(4rem,18vw,7rem)]
+          font-bold
+          uppercase
+          leading-[0.72]
+          tracking-[-0.06em]
+          text-[#1F3050]
+        "
+      >
+        <span className="name-line block">Simran</span>
+        <span className="name-line block">
+          Koli<span className="text-[#526583]">.</span>
+        </span>
+      </h1>
+    </div>
+
+    <div
+      className="
+        mt-auto
+        max-w-107.5
+        pb-10
+        sm:pb-12
+        md:pb-16
+        lg:pb-20
+      "
+    >
+      <div className="font-[galaxy] uppercase leading-[0.88]">
+        <span className="role-line block text-[clamp(2rem,4vw,3.5rem)] text-[#1F3050]">
+          Frontend
+        </span>
+
+        <span className="role-line block text-[clamp(2rem,4vw,3.5rem)] text-[#526583]">
+          Developer
+        </span>
+      </div>
+
+      <p className="mt-5 max-w-97.5 font-[stars] text-[11px] leading-[1.7] tracking-wide text-[#344866] sm:text-xs md:text-[13px]">
+        <span className="para-line block">
+          I build modern, interactive and responsive
+        </span>
+
+        <span className="para-line block">
+          digital experiences with React, GSAP
+        </span>
+
+        <span className="para-line block">
+          and thoughtful frontend design.
+        </span>
+      </p>
+
+      <div className="hero-actions mt-6">
+        <a
+          href="/simran.docx"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="
+            inline-flex
+            items-center
+            gap-3
+            rounded-full
+            bg-[#1F3050]
+            px-6
+            py-3
+            font-[space]
+            text-[9px]
+            uppercase
+            tracking-[0.22em]
+            text-white
+            transition-all
+            duration-300
+            hover:bg-[#344866]
+          "
+        >
+          View CV
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+    <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between sm:bottom-6 sm:left-8 sm:right-8 md:left-12 md:right-12 lg:left-16 lg:right-16">
+
+      <span className="font-[space] text-[9px] tracking-[0.15em] text-[#344866] sm:text-[10px]">
+        {time}
+      </span>
+      <button
+        onClick={scrollTonext}
+        className="group flex items-center gap-2 text-[#344866]"
+      >
+        <span className="hidden font-[space] text-[9px] uppercase tracking-[0.2em] sm:block">
+          Scroll to explore
+        </span>
+
+        <span
+          className="
+            scroll-arrow
+            flex h-8 w-8
+            items-center justify-center
+            rounded-full
+            border border-[#1F3050]/20
+            text-sm
+            transition-all
+            duration-300
+            group-hover:bg-[#1F3050]
+            group-hover:text-white
+          "
+        >
+          ↓
+        </span>
+      </button>
+    </div>
+  </div>
+</main>
   );
 };
 export default Herotext;

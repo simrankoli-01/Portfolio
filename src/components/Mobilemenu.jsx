@@ -35,7 +35,7 @@ const Mobilemenu = ({ isOpen, onClose, scrollRef }) => {
       />
 
       <aside
-        className={`absolute left-0 top-0 h-full w-full border-r border-white/10 bg-black px-6 py-5 transition-transform duration-500 ease-[cubic-bezier(0.76,0,0.24,1)]
+        className={`absolute left-0 top-0 h-full w-full border-r border-white/10 bg-[#0d182d] px-6 py-2 transition-transform duration-500 ease-[cubic-bezier(0.76,0,0.24,1)]
           ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
         aria-hidden={!isOpen}
       >
@@ -63,7 +63,7 @@ const Mobilemenu = ({ isOpen, onClose, scrollRef }) => {
               key={link.id}
               type="button"
               onClick={() => scrollToSection(link.id)}
-              className="group flex items-center border-b border-white/10 py-5 text-left font-[stars] text-3xl transition-all duration-300 hover:pl-3"
+              className="group flex items-center border-b border-white/10 py-3 text-left font-[stars] text-3xl transition-all duration-300 hover:pl-3"
             >
               <span className="mr-3 font-[galaxy] text-xs text-white/30 transition-colors duration-300 group-hover:text-white/70">
                 {link.number}
@@ -76,7 +76,7 @@ const Mobilemenu = ({ isOpen, onClose, scrollRef }) => {
           ))}
         </nav>
 
-        <div className="absolute bottom-8 left-6 right-6 flex items-center justify-between">
+        <div className="absolute bottom-0 left-6 right-6 flex items-center justify-between">
           <span className="font-[comet] text-[9px] uppercase tracking-[0.3em] text-white/30">
             Simran Koli
           </span>
