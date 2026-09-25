@@ -75,7 +75,7 @@ const Home = ({ startAnimation = false }) => {
         w-full
         overflow-hidden
         cursor-none
-        bg-[#e1d8c4]
+        bg-black
       "
     >
 
@@ -83,20 +83,19 @@ const Home = ({ startAnimation = false }) => {
         className="
     absolute
     left-1/2
-    top-1/2
+    md:top-1/2
+    top-96
     z-1
     aspect-square
     w-[88vw]
-    max-w-[720px]
+    max-w-180
     -translate-x-1/2
     -translate-y-1/2
     sm:w-[78vw]
     md:w-[68vw]
     lg:w-[58vw]
     xl:w-[52vw]
-  "
-      >
-        {/* Dome */}
+  ">
         <div
           ref={domeRef}
           className="

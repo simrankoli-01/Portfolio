@@ -19,7 +19,7 @@ const Navbar = ({ scrollRef }) => {
         <>
             <header className="fixed inset-x-0 top-0 z-90 px-3 py-4">
                 <div className="mx-auto flex w-full max-w-4xl items-center justify-between gap-3">
-                    <div className="flex items-center text-[#7084a9] gap-2 rounded-full border border-[#7084a9]/40 bg-[#1F3050]/10 md:px-3 px-2 md:py-2 py-1 backdrop-blur-md">
+                    <div className="flex items-center gap-2 rounded-full border border-white/40 bg-white/10 text-white md:px-3 px-2 md:py-2 py-1 backdrop-blur-md">
                         <div className="magnetic-button hidden items-center gap-2 sm:flex">
                             <SlLocationPin
                                 aria-hidden="true"
@@ -37,14 +37,14 @@ const Navbar = ({ scrollRef }) => {
                         >
                             <IoMenu
                                 aria-hidden="true"
-                                className="text-2xl text-[#7084a9]"
+                                className="text-2xl text-white"
                             />
                         </button>
                     </div>
                     <div className="flex justify-center">
                         <nav
                             aria-label="Main navigation"
-                            className="flex items-center justify-between gap-3 rounded-full px-2 py-1.5  md:border shadow-xl shadow-[#1F3050]/20 md:border-[#7084a9]/30 md:bg-[#1F3050]/10 md:backdrop-blur-xl md:shadow-lg">
+                            className="flex items-center justify-between gap-3 rounded-full px-2 py-1.5  md:border shadow-xl shadow-[#1F3050]/20 md:border-white/30 md:bg-white/10 md:backdrop-blur-xl md:shadow-lg">
                             <a
                                 href="#"
                                 aria-label="Go to home page" >
@@ -58,19 +58,19 @@ const Navbar = ({ scrollRef }) => {
                                 <div className="hidden items-center gap-3 sm:flex">
                                     <a
                                         onClick={() => scrollToSection("about")}
-                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-[#7084a9] text-[#7084a9] sm:text-base"
+                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-white text-white sm:text-base"
                                     >
                                         About
                                     </a>
                                     <a
                                         onClick={() => scrollToSection("work")}
-                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-[#7084a9] text-[#7084a9] sm:text-base"
+                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-white text-white sm:text-base"
                                     >
                                         Work
                                     </a>
                                     <a
                                         onClick={() => scrollToSection("skills")}
-                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-[#7084a9] text-[#7084a9] sm:text-base"
+                                        className="magnetic-button rounded-2xl px-2 py-0.5 font-[stars] text-sm transition-all duration-200 hover:ring hover:ring-white text-white sm:text-base"
                                     >
                                         Skills
                                     </a>
