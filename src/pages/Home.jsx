@@ -83,22 +83,18 @@ const Home = ({ startAnimation = false }) => {
   className="
     absolute
     left-1/2
-    bottom-[-8%]
+    bottom-35
     z-1
     aspect-square
     w-screen
     max-w-180
     -translate-x-1/2
-
-    sm:bottom-[-10%]
     sm:w-[88vw]
-
     md:top-1/2
     md:bottom-auto
     md:w-[68vw]
     md:max-w-180
     md:-translate-y-1/2
-
     lg:w-[58vw]
     xl:w-[52vw]
   "

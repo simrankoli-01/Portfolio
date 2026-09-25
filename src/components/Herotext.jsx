@@ -96,10 +96,9 @@ const Herotext = ({ startAnimation = false }) => {
 
         <div
           className="
-        mt-auto
+       mt-5
         max-w-107.5
-        pb-10
-        sm:pb-12
+        pb-1
         md:pb-16
         lg:pb-20
       "
@@ -157,7 +156,7 @@ const Herotext = ({ startAnimation = false }) => {
             </a>
           </div>
         </div>
-        <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between sm:bottom-6 sm:left-8 sm:right-8 md:left-12 md:right-12 lg:left-16 lg:right-16">
+        <div className="absolute md:bottom-1 left-5 right-5 flex items-center justify-between sm:left-8 sm:right-8 md:left-12 md:right-12 lg:left-16 lg:right-16">
 
           <span className="font-[space] text-[9px] tracking-[0.15em] text-white sm:text-[10px]">
             {time}
