@@ -6,6 +6,7 @@ import { FaGithub } from 'react-icons/fa'
 import weatherImg from '../assets/images/forecast.webp'
 import blogImg from '../assets/images/blog.webp'
 import currencyImg from '../assets/images/currency.webp'
+import culinaryhub from '../assets/images/culinary_hub.png'
 gsap.registerPlugin(ScrollTrigger)
 
 const Work = () => {
@@ -35,6 +36,14 @@ const Work = () => {
       image: currencyImg,
       url: 'https://exchangecurrencywith.netlify.app/',
       github_url: 'https://github.com/simrankoli-01/weather-app'
+    },
+    {
+      id: 4,
+      title: 'Culinary Hub',
+      description: 'Where every recipe tells a delicious story.',
+      image: culinaryhub,
+      url: 'https://culinaryhubb.netlify.app/',
+      github_url: 'https://github.com/simrankoli-01/Culinary-Hub'
     }
   ]
   useGSAP(() => {
